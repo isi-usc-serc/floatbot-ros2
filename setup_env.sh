@@ -50,7 +50,6 @@ echo "Installing ROS2 dependencies via rosdep..."
 # Source ROS 2 and activate venv so pip-mapped rosdep keys (like casadi-pip) install into .venv
 source "/opt/ros/$ROS_DISTRO/setup.bash"
 source "$VENV_DIR/bin/activate"
-
 rosdep install --from-paths "$WS_DIR/src" --ignore-src -y -r
 
 echo "Setup complete!"
