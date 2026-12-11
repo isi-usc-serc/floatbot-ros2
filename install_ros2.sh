@@ -33,11 +33,7 @@ sudo apt install -y "ros-${ROS_DISTRO}-ros-base"
 
 # STEP 5: Install ROS2 dev tools
 echo "Installing ROS2 dev tools..."
-sudo apt update && sudo apt install -y python3-rosdep ros-dev-tools
-if [ ! -f /etc/ros/rosdep/sources.list.d/20-default.list ]; then
-    sudo rosdep init
-fi
-rosdep update
+sudo apt update && sudo apt install -y ros-dev-tools
 
 # STEP 6: Configure environment sourcing
 BASHRC="$HOME/.bashrc"
